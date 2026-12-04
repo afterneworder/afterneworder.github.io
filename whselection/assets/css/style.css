@@ -1,0 +1,119 @@
+body {
+    color: #000;
+    font-family: basier, maison, arial, sans-serif;
+    font-size: 11pt;
+    text-align: center;
+    letter-spacing:1px;
+    background: #fff;
+    padding: 0;
+    margin: 0 auto;
+    word-break: keep-all;
+}
+
+h2 {
+    margin-top: 50px;
+}
+
+/*a:link { color:#0074ff; }*/
+a:visited { color:blue;}
+a:hover { color: black; text-decoration:underline; outline:none; }
+a:active { color:#0074ff; text-decoration:none; outline:none; }
+
+.heading {font-family: maison;font-size:34pt;color:#fff;background-color:yellow;
+}
+
+#container tr { list-style: none; }
+#container .buttons { margin-bottom: 10px; }
+
+#container .list tr { width: 100%; border-bottom: 1px dotted #CCC; margin-bottom: 10px; padding-bottom: 10px; }
+
+#container .grid tr { float: left; width: 20%; height: 50px; border-right: 1px dotted #CCC; border-bottom: 1px dotted #CCC; padding: 20px; }
+
+
+thead {font-size:9pt;}
+
+.column {
+width: 50%;
+float: left;
+}
+
+.table {
+  width: 100%;
+  margin-bottom: 0.5rem;
+  color: black;
+}
+
+.table th,
+.table td {
+  padding: 0.30rem;
+  vertical-align: center;
+  border-top: 1px solid #04E890;
+}
+
+.table thead th {
+  vertical-align: bottom;
+  border-bottom: 2px solid #04E890;
+}
+
+.table tbody + tbody {
+  border-top: 2px solid #04E890;
+}
+
+.table-sm th,
+.table-sm td {
+  padding: 0rem;
+}
+
+.table-bordered {
+  border: 1px solid black;
+    border-collapse: collapse;
+}
+
+.table-bordered th,
+.table-bordered td {
+  border: 1px solid #000;
+}
+
+.table-bordered thead th,
+.table-bordered thead td {
+  border-bottom-width: 0px;
+}
+
+.table-grid {
+    width:80%;
+    margin:0 auto;
+}
+
+.dataTables_filter {
+     display: none;
+}
+
+.dataTables_info {
+     display: none;
+}
+
+.zoom {
+  padding: 0px;
+  transition: transform 0s;
+  height: 50px;
+  margin: 0 auto;
+  transform-origin: left top;
+}
+
+.zoom:hover {
+  -ms-transform: scale(10); /* IE 9 */
+  -webkit-transform: scale(10); /* Safari 3-8 */
+  transform: scale(12); 
+}
+
+.gridimg {
+    width:75%;
+    padding: 10px;
+}
+
+.hiddenRow {
+    padding: 0 !important;
+}
+.hidden{display:none;visibility:hidden}
+
+.color{height:30px;}
